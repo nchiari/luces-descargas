@@ -1,6 +1,6 @@
 {
-  "codigo": 7,
-  "version": "0.4.2",
-  "notas": "Desde la próxima, las actualizaciones se instalan sin el cartel de Android cuando el teléfono lo permite.",
-  "sha256": "8053798edeaea93f3a54453caa8380d01ad9f7590d208b95aab3e4371c91a20d"
+  "codigo": 11,
+  "version": "0.5.0",
+  "notas": "Agrega un widget o un botón en los ajustes rápidos para usar las luces sin abrir la app. Está en Ajustes, Accesos rápidos.",
+  "sha256": "fbdb6d510ea90509300869b0ebbaab0cc1d43d562d884fee8c8435c727803c0c"
 }
