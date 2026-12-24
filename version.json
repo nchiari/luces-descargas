@@ -1,6 +1,6 @@
 {
-  "codigo": 11,
-  "version": "0.5.0",
-  "notas": "Agrega un widget o un botón en los ajustes rápidos para usar las luces sin abrir la app. Está en Ajustes, Accesos rápidos.",
-  "sha256": "fbdb6d510ea90509300869b0ebbaab0cc1d43d562d884fee8c8435c727803c0c"
+  "codigo": 12,
+  "version": "0.6.0",
+  "notas": "Ahora se llama MAGI y estrena apariencia de centro de mando. La anterior sigue en Ajustes, Apariencia.",
+  "sha256": "6a6cf0aafdb23fe716af255b486484c205795b16b7d1d7b67982d23a3e85b77e"
 }
