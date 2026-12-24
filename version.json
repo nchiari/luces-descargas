@@ -1,6 +1,6 @@
 {
-  "codigo": 20,
-  "version": "0.10.3",
-  "notas": "El inicio muestra enseguida qué lámparas están prendidas.",
-  "sha256": "7771530bec032707124b4e540b3ab8024b22fe89bb40523c1b7f8e3641ad1cda"
+  "codigo": 21,
+  "version": "0.10.4",
+  "notas": "Los grupos ocupan todo el ancho en el Centro de mando II.",
+  "sha256": "8f1614796818b2c9ce7d9050d7eab755fb94bca73f9d61af4f0f33518b70c2d1"
 }
