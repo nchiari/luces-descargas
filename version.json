@@ -1,6 +1,6 @@
 {
-  "codigo": 32,
-  "version": "0.15.0",
-  "notas": "Los grupos se ordenan de la A a la Z, y se pueden arrastrar para cambiarlos de lugar.",
-  "sha256": "565f34781921ada7af471dc0d607edff5e3d5599b0ade003a00fd29ec04fc612"
+  "codigo": 33,
+  "version": "0.16.0",
+  "notas": "El widget ahora es un control remoto que armas a tu gusto. Escenas y modos también se arrastran.",
+  "sha256": "3dcdd71eccc530ac47abbddaf5bcf1cd5d7bfbc88b082e66eda58aa1bc2cdf33"
 }
