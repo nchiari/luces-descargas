@@ -1,6 +1,6 @@
 {
-  "codigo": 12,
-  "version": "0.6.0",
-  "notas": "Ahora se llama MAGI y estrena apariencia de centro de mando. La anterior sigue en Ajustes, Apariencia.",
-  "sha256": "6a6cf0aafdb23fe716af255b486484c205795b16b7d1d7b67982d23a3e85b77e"
+  "codigo": 13,
+  "version": "0.7.0",
+  "notas": "Suma las lámparas de Smart Life, como las Energeeks. Se conectan una vez en Ajustes, Conectar con Smart Life.",
+  "sha256": "5a63fed07522002d9d086a0543eacc2bd790692c2dbae8f4c2a37f7e287e99f3"
 }
