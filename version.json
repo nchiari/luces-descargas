@@ -1,6 +1,6 @@
 {
-  "codigo": 15,
-  "version": "0.9.0",
-  "notas": "Suma una segunda versión del centro de mando. Se elige en Ajustes, Apariencia.",
-  "sha256": "463dacc3feb13856b4ec052c397127580b38fd19fc562d10a931a1c9b0e7daee"
+  "codigo": 16,
+  "version": "0.9.1",
+  "notas": "Los ajustes de luz abren en Blancos, que ahora está a la izquierda.",
+  "sha256": "c9a87ac41391d796c7530a0ec9f9f3c3fa558e631efbc54366490249601f310f"
 }
