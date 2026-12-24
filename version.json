@@ -1,6 +1,6 @@
 {
-  "codigo": 6,
-  "version": "0.4.1",
-  "notas": "Ya no se repite el grupo Todas cuando otro grupo tiene las mismas lámparas.",
-  "sha256": "775b6ec17082f0f4dcac00a5b1c6868b73cc6c26e550fdc32c3cf294e6ceba28"
+  "codigo": 7,
+  "version": "0.4.2",
+  "notas": "Desde la próxima, las actualizaciones se instalan sin el cartel de Android cuando el teléfono lo permite.",
+  "sha256": "8053798edeaea93f3a54453caa8380d01ad9f7590d208b95aab3e4371c91a20d"
 }
