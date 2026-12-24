@@ -1,6 +1,6 @@
 {
-  "codigo": 31,
-  "version": "0.14.0",
-  "notas": "Modos por zona o por lámpara, intensidad hasta 1 % en las que lo permiten, y grupos más claros.",
-  "sha256": "72846884bfa7ff796f7b36030d926466789fb9369b673fa679ee1bec7128281d"
+  "codigo": 32,
+  "version": "0.15.0",
+  "notas": "Los grupos se ordenan de la A a la Z, y se pueden arrastrar para cambiarlos de lugar.",
+  "sha256": "565f34781921ada7af471dc0d607edff5e3d5599b0ade003a00fd29ec04fc612"
 }
