@@ -1,6 +1,6 @@
 {
-  "codigo": 35,
-  "version": "0.17.0",
-  "notas": "Quedan dos centros de mando, el I y el II, y el control remoto de la pantalla de inicio tiene un diseño propio para cada apariencia: cambia solo al cambiar la de la app.",
-  "sha256": "947a9ad9ad5e888a1c06bb023927096650eb4dceccc26b9f0ecbc7ca638b5897"
+  "codigo": 37,
+  "version": "0.17.1",
+  "notas": "Al cambiar la intensidad, la temperatura o el color de toda la casa, solo cambian las luces prendidas: las apagadas siguen apagadas.",
+  "sha256": "390b600b78377e48c4a31846ef85f53b9de0027a8ccd7ff8e1086b1d319479ed"
 }
