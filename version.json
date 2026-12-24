@@ -1,6 +1,6 @@
 {
-  "codigo": 22,
-  "version": "0.11.0",
-  "notas": "Crea tus propios modos, y suma el modo Descanso.",
-  "sha256": "68e7eb4ecc7eaa5976efc9f464178f7c038ff04d8b6d492508ce1839339e4200"
+  "codigo": 24,
+  "version": "0.12.0",
+  "notas": "Centro de mando III, más limpio. La apariencia Original estrena logo y toma el color de tus luces. Todos los modos se pueden editar.",
+  "sha256": "f76249bff134a497233a46183b1d0925ce2c1449c8d6930c958f49d6eea4d4f9"
 }
