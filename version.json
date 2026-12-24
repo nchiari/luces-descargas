@@ -1,6 +1,6 @@
 {
-  "codigo": 13,
-  "version": "0.7.0",
-  "notas": "Suma las lámparas de Smart Life, como las Energeeks. Se conectan una vez en Ajustes, Conectar con Smart Life.",
-  "sha256": "5a63fed07522002d9d086a0543eacc2bd790692c2dbae8f4c2a37f7e287e99f3"
+  "codigo": 14,
+  "version": "0.8.0",
+  "notas": "Los grupos pasan al frente y se despliegan. Mantén presionada una lámpara para ajustarla.",
+  "sha256": "aad190100d0e84124a1b05748335f320de427d8e02edef9c0501bc5b50d0084c"
 }
