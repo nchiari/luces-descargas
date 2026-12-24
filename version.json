@@ -1,6 +1,6 @@
 {
-  "codigo": 16,
-  "version": "0.9.1",
-  "notas": "Los ajustes de luz abren en Blancos, que ahora está a la izquierda.",
-  "sha256": "c9a87ac41391d796c7530a0ec9f9f3c3fa558e631efbc54366490249601f310f"
+  "codigo": 17,
+  "version": "0.10.0",
+  "notas": "Suma cinco modos: código rojo, batería interna, chimenea, tormenta y navidad.",
+  "sha256": "aee895388153feb6c8e6ee2933867dff2ce37cc8cfc7f360bf20aea341646b84"
 }
