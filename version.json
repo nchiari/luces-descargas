@@ -1,6 +1,6 @@
 {
-  "codigo": 4,
-  "version": "0.3.0",
-  "notas": "Guarda escenas y ponlas con un toque. Desde ahora, Luces se actualiza sola desde este botón.",
-  "sha256": "0aec06b9a1cc3d07540d2b60462af2609c633dab314b71456aea526ebe09c76a"
+  "codigo": 5,
+  "version": "0.4.0",
+  "notas": "Conecta tus WiZ con el archivo que exporta su app: trae la clave, los nombres y los grupos.",
+  "sha256": "5b0f3506f4686de55e0964e3773bf2961c959f919edc2dfe6087d2296f1ea494"
 }
