@@ -1,6 +1,6 @@
 {
-  "codigo": 33,
-  "version": "0.16.0",
-  "notas": "El widget ahora es un control remoto que armas a tu gusto. Escenas y modos también se arrastran.",
-  "sha256": "3dcdd71eccc530ac47abbddaf5bcf1cd5d7bfbc88b082e66eda58aa1bc2cdf33"
+  "codigo": 34,
+  "version": "0.16.1",
+  "notas": "Arreglo: el widget queda puesto en la pantalla de inicio al terminar de configurarlo.",
+  "sha256": "0e4e4e35024e9aed8f3bd4a220a354b51958280b08ac8c9f197403ccfba7d68c"
 }
