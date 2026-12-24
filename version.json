@@ -1,6 +1,6 @@
 {
-  "codigo": 19,
-  "version": "0.10.2",
-  "notas": "Botones de más y menos para temperatura e intensidad, y blancos desde 2100 K.",
-  "sha256": "e4b8978fa0574cff32d427abefa5e613f1d3e410fab2007eaccbe567d0e0ba46"
+  "codigo": 20,
+  "version": "0.10.3",
+  "notas": "El inicio muestra enseguida qué lámparas están prendidas.",
+  "sha256": "7771530bec032707124b4e540b3ab8024b22fe89bb40523c1b7f8e3641ad1cda"
 }
