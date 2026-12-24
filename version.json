@@ -1,6 +1,6 @@
 {
-  "codigo": 29,
-  "version": "0.13.0",
-  "notas": "Ya puedes sumar una lámpara LEDVANCE con su ID y su clave local, desde Ajustes.",
-  "sha256": "806a181bd047ececb71105548faf96029139b3898ec22e11b61b381137f92e4b"
+  "codigo": 30,
+  "version": "0.13.1",
+  "notas": "Ajustes más simple: lo de conectar lámparas ahora está en «Agregar lámparas».",
+  "sha256": "170eda98c4c8ec10d4eb5e9d957f4e8d8cbfa7d482f6ca17663202a7101d5c40"
 }
