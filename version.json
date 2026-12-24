@@ -1,6 +1,6 @@
 {
-  "codigo": 18,
-  "version": "0.10.1",
-  "notas": "Ícono nuevo.",
-  "sha256": "2bf5f5f1ab3a4d372c0d030d30239d4fdf437a8b88f1bdf2f49f41b86afa1e83"
+  "codigo": 19,
+  "version": "0.10.2",
+  "notas": "Botones de más y menos para temperatura e intensidad, y blancos desde 2100 K.",
+  "sha256": "e4b8978fa0574cff32d427abefa5e613f1d3e410fab2007eaccbe567d0e0ba46"
 }
