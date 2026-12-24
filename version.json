@@ -1,6 +1,6 @@
 {
-  "codigo": 14,
-  "version": "0.8.0",
-  "notas": "Los grupos pasan al frente y se despliegan. Mantén presionada una lámpara para ajustarla.",
-  "sha256": "aad190100d0e84124a1b05748335f320de427d8e02edef9c0501bc5b50d0084c"
+  "codigo": 15,
+  "version": "0.9.0",
+  "notas": "Suma una segunda versión del centro de mando. Se elige en Ajustes, Apariencia.",
+  "sha256": "463dacc3feb13856b4ec052c397127580b38fd19fc562d10a931a1c9b0e7daee"
 }
