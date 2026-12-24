@@ -1,6 +1,6 @@
 {
-  "codigo": 17,
-  "version": "0.10.0",
-  "notas": "Suma cinco modos: código rojo, batería interna, chimenea, tormenta y navidad.",
-  "sha256": "aee895388153feb6c8e6ee2933867dff2ce37cc8cfc7f360bf20aea341646b84"
+  "codigo": 18,
+  "version": "0.10.1",
+  "notas": "Ícono nuevo.",
+  "sha256": "2bf5f5f1ab3a4d372c0d030d30239d4fdf437a8b88f1bdf2f49f41b86afa1e83"
 }
