@@ -1,6 +1,6 @@
 {
-  "codigo": 26,
-  "version": "0.12.1",
-  "notas": "Centro de mando III, más limpio. La apariencia Original estrena logo y toma el color de tus luces. Todos los modos se pueden editar.",
-  "sha256": "2691496398dc3b8112998c38ca61ea088acaf1523fe220d4a296126dd608f6e7"
+  "codigo": 29,
+  "version": "0.13.0",
+  "notas": "Ya puedes sumar una lámpara LEDVANCE con su ID y su clave local, desde Ajustes.",
+  "sha256": "806a181bd047ececb71105548faf96029139b3898ec22e11b61b381137f92e4b"
 }
