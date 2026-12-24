@@ -1,6 +1,6 @@
 {
-  "codigo": 30,
-  "version": "0.13.1",
-  "notas": "Ajustes más simple: lo de conectar lámparas ahora está en «Agregar lámparas».",
-  "sha256": "170eda98c4c8ec10d4eb5e9d957f4e8d8cbfa7d482f6ca17663202a7101d5c40"
+  "codigo": 31,
+  "version": "0.14.0",
+  "notas": "Modos por zona o por lámpara, intensidad hasta 1 % en las que lo permiten, y grupos más claros.",
+  "sha256": "72846884bfa7ff796f7b36030d926466789fb9369b673fa679ee1bec7128281d"
 }
