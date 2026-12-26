@@ -1,6 +1,6 @@
 {
-  "codigo": 37,
-  "version": "0.17.1",
-  "notas": "Al cambiar la intensidad, la temperatura o el color de toda la casa, solo cambian las luces prendidas: las apagadas siguen apagadas.",
-  "sha256": "390b600b78377e48c4a31846ef85f53b9de0027a8ccd7ff8e1086b1d319479ed"
+  "codigo": 38,
+  "version": "0.18.0",
+  "notas": "Cada modo puede llevar un sonido elegido por ti. En Batería interna hay uno para el último minuto y otro para el final.",
+  "sha256": "521bdab1091286e0f225121f1e6dbf45b0a968c570369333ae65486379373e60"
 }
