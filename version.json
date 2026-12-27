@@ -1,6 +1,6 @@
 {
-  "codigo": 40,
-  "version": "0.19.1",
-  "notas": "Desliza hacia abajo en el inicio para actualizar el estado de las luces. Las tarjetas muestran hasta cinco luces y cuántas más hay.",
-  "sha256": "ff1d4202f041c2e8e8007fd76c5d1ae28377d56c132ac45ba1df6fe8aedda77c"
+  "codigo": 41,
+  "version": "0.19.2",
+  "notas": "Los sonidos que eliges para los modos pueden durar hasta 2 minutos y medio.",
+  "sha256": "cb06e8ef4c7e1362554b27075792d280997b771ff8dce9a06e923f0775ad34eb"
 }
