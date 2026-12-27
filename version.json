@@ -1,6 +1,6 @@
 {
-  "codigo": 38,
-  "version": "0.18.0",
-  "notas": "Cada modo puede llevar un sonido elegido por ti. En Batería interna hay uno para el último minuto y otro para el final.",
-  "sha256": "521bdab1091286e0f225121f1e6dbf45b0a968c570369333ae65486379373e60"
+  "codigo": 39,
+  "version": "0.19.0",
+  "notas": "Desliza hacia abajo en el inicio para actualizar el estado de las luces. Además, se actualizan solas más seguido.",
+  "sha256": "2c199477f6bc55812dd67628a6cd9f0aa1b33b24c2e40525b7bdf232be77c8c0"
 }
