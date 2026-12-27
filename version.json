@@ -1,6 +1,6 @@
 {
-  "codigo": 41,
-  "version": "0.19.2",
-  "notas": "Los sonidos que eliges para los modos pueden durar hasta 2 minutos y medio.",
-  "sha256": "cb06e8ef4c7e1362554b27075792d280997b771ff8dce9a06e923f0775ad34eb"
+  "codigo": 43,
+  "version": "0.19.4",
+  "notas": "En Batería interna, la luz respira cada vez más rápido y tu sonido suena desde el principio de la cuenta. También puedes dejarlo solo para el último minuto.",
+  "sha256": "2fb5ffbd694940a76d0816ef356d73a4e20e065a3a9fd24f9a8f24367bd652ee"
 }
