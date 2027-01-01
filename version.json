@@ -1,6 +1,6 @@
 {
-  "codigo": 43,
-  "version": "0.19.4",
-  "notas": "En Batería interna, la luz respira cada vez más rápido y tu sonido suena desde el principio de la cuenta. También puedes dejarlo solo para el último minuto.",
-  "sha256": "2fb5ffbd694940a76d0816ef356d73a4e20e065a3a9fd24f9a8f24367bd652ee"
+  "codigo": 44,
+  "version": "0.20.0",
+  "notas": "Dentro de cada grupo y lámpara aparecen las escenas que los incluyen, para ponerlas con un toque.",
+  "sha256": "20268f768f6d6e220667b5876f303cca47160a3310ec25c416d62b4f40003a8c"
 }
